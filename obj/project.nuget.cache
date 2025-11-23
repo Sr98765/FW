@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "14kMSS4bgac=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sunthi\\OneDrive - ASSA ABLOY Group\\Documents\\Sunil Repos\\Sunil_ConsoleApp\\Sunil_ConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.android-arm.runtime.native.system.io.ports\\9.0.10\\runtime.android-arm.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.android-arm64.runtime.native.system.io.ports\\9.0.10\\runtime.android-arm64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.android-x64.runtime.native.system.io.ports\\9.0.10\\runtime.android-x64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.android-x86.runtime.native.system.io.ports\\9.0.10\\runtime.android-x86.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-arm.runtime.native.system.io.ports\\9.0.10\\runtime.linux-arm.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-arm64.runtime.native.system.io.ports\\9.0.10\\runtime.linux-arm64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-bionic-arm64.runtime.native.system.io.ports\\9.0.10\\runtime.linux-bionic-arm64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-bionic-x64.runtime.native.system.io.ports\\9.0.10\\runtime.linux-bionic-x64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-musl-arm.runtime.native.system.io.ports\\9.0.10\\runtime.linux-musl-arm.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-musl-arm64.runtime.native.system.io.ports\\9.0.10\\runtime.linux-musl-arm64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-musl-x64.runtime.native.system.io.ports\\9.0.10\\runtime.linux-musl-x64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.linux-x64.runtime.native.system.io.ports\\9.0.10\\runtime.linux-x64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.maccatalyst-arm64.runtime.native.system.io.ports\\9.0.10\\runtime.maccatalyst-arm64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.maccatalyst-x64.runtime.native.system.io.ports\\9.0.10\\runtime.maccatalyst-x64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.native.system.io.ports\\9.0.10\\runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.osx-arm64.runtime.native.system.io.ports\\9.0.10\\runtime.osx-arm64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\runtime.osx-x64.runtime.native.system.io.ports\\9.0.10\\runtime.osx-x64.runtime.native.system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\system.io.ports\\9.0.10\\system.io.ports.9.0.10.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\tsl.asciiprotocol\\6.3.4\\tsl.asciiprotocol.6.3.4.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\tsl.rfid.asciiprotocol.core\\6.3.4\\tsl.rfid.asciiprotocol.core.6.3.4.nupkg.sha512",
+    "C:\\Users\\sunthi\\.nuget\\packages\\tsl.rfid.operations\\6.3.4\\tsl.rfid.operations.6.3.4.nupkg.sha512"
+  ],
+  "logs": []
+}
