@@ -10,7 +10,7 @@ class Program
     public static async Task Main()
     {
         Console.WriteLine("===============================");
-        Console.WriteLine("   Firmware Capabilities App ");
+        Console.WriteLine("   Firmware Capabilities App jhg");
         Console.WriteLine("===============================\n");
 
         //Gives List of all serial ports 
@@ -256,4 +256,3 @@ public class GenericAsciiCommand : IAsciiCommand, IAsciiCommandSynchronousRespon
         return true;
     }
 }
-
